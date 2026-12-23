@@ -1,9 +1,9 @@
 ---
-name: papers
-description: Levanta papers científicos sobre metodologias de IA aplicadas à medicina publicados nos últimos 7 dias, sobre um tópico específico que o usuário fornece. Use esta skill SEMPRE que o usuário pedir "/papers", "papers da semana", "o que saiu essa semana sobre [tópico]", "varrer arxiv/pubmed/medrxiv", "levantamento semanal de papers", "novidades em IA médica", "papers recentes sobre [tema]", "o que foi publicado essa semana em IA médica", "semana de [tópico]", "últimos papers sobre IA em saúde". A skill pergunta o tópico ao ser iniciada (se não for fornecido na mesma mensagem), varre arXiv, PubMed e medRxiv no intervalo dos últimos 7 dias em paralelo, filtra por relevância metodológica em IA/ML aplicada a saúde, deduplica por DOI e entrega lista estruturada inline com título, autores, venue, data, abstract destacado, link e DOI, pronta para triagem. Diferente da /radar-academico (busca manual por consulta web, baixa PDFs e resume), a /papers roda um script contra as APIs das três fontes.
+name: frontiers
+description: Levanta papers científicos sobre metodologias de IA aplicadas à medicina publicados nos últimos 7 dias, sobre um tópico específico que o usuário fornece. Use esta skill SEMPRE que o usuário pedir "/frontiers", "papers da semana", "o que saiu essa semana sobre [tópico]", "varrer arxiv/pubmed/medrxiv", "levantamento semanal de papers", "novidades em IA médica", "papers recentes sobre [tema]", "o que foi publicado essa semana em IA médica", "semana de [tópico]", "últimos papers sobre IA em saúde". A skill pergunta o tópico ao ser iniciada (se não for fornecido na mesma mensagem), varre arXiv, PubMed e medRxiv no intervalo dos últimos 7 dias em paralelo, filtra por relevância metodológica em IA/ML aplicada a saúde, deduplica por DOI e entrega lista estruturada inline com título, autores, venue, data, abstract destacado, link e DOI, pronta para triagem. Diferente da /radar-academico (busca manual por consulta web, baixa PDFs e resume), a /frontiers roda um script contra as APIs das três fontes.
 ---
 
-# Skill `/papers`: Papers de IA em Medicina da Última Semana
+# Skill `/frontiers`: Papers de IA em Medicina da Última Semana
 
 ## Visão geral
 
@@ -17,8 +17,8 @@ A skill pode ser acionada de duas formas:
 
 | Como o usuário aciona | Ação |
 |---|---|
-| `/papers` (sem tópico) | Pergunte: **"Qual tópico você quer varrer esta semana? Ex: 'LLMs para extração de EHR', 'modelos de predição de sepse', 'fairness em radiologia', 'foundation models para imagem médica'."** E espere a resposta. |
-| `/papers LLMs para EHR` | Use o tópico fornecido direto, não pergunte de novo. |
+| `/frontiers` (sem tópico) | Pergunte: **"Qual tópico você quer varrer esta semana? Ex: 'LLMs para extração de EHR', 'modelos de predição de sepse', 'fairness em radiologia', 'foundation models para imagem médica'."** E espere a resposta. |
+| `/frontiers LLMs para EHR` | Use o tópico fornecido direto, não pergunte de novo. |
 | "papers da semana sobre X" | Use X como tópico direto. |
 
 **IMPORTANTE, tradução PT→EN:** As bases (arXiv, PubMed, medRxiv) indexam em inglês. Se o tópico vier em português, **traduza para inglês técnico** antes de passar para o script. Exemplos:
@@ -112,8 +112,8 @@ Papers separados por linha em branco. Numeração sequencial. Ordenação por da
 
 | Usuário diz | O que você faz |
 |---|---|
-| `/papers` | Pergunte o tópico |
-| `/papers foundation models radiologia` | Rode o script com `--topic "foundation models radiologia"` |
+| `/frontiers` | Pergunte o tópico |
+| `/frontiers foundation models radiologia` | Rode o script com `--topic "foundation models radiologia"` |
 | `papers da semana sobre sepsis prediction` | Rode o script com `--topic "sepsis prediction"` |
 | `o que saiu esse mês em LLM clínico?` | Rode o script com `--topic "clinical LLM"` e `--days 30` |
 | `me mostra só do PubMed` | Rode com `--no-arxiv --no-medrxiv` |

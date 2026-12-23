@@ -91,7 +91,7 @@ laboratório, o projeto em andamento, a prática clínica ou a regulação de IA
 |---|---|---|
 | `/abstract` | 5 tópicos em markdown, sem visual | Triagem rápida, leitura em 30 s |
 | `/paper-review` | Leitura crítica: metodologia, pontos fortes e fracos | Decidir se o paper sustenta uma citação |
-| `/papers` | Lista dos papers da semana sobre um tópico | Descobrir o que saiu, antes de triar |
+| `/frontiers` | Lista dos papers da semana sobre um tópico | Descobrir o que saiu, antes de triar |
 
 ---
 

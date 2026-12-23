@@ -11,7 +11,7 @@ description: >
   "revista sem taxa", "sem APC", "onde publicar isso", "qual journal de alto impacto pra esse
   paper", "essa revista é boa", "essa revista é predatória", "quanto custa publicar nessa
   revista", ou ao terminar um manuscrito e perguntar o destino. NÃO confundir com /paper e
-  /artigo (que escrevem o manuscrito), /paper cover (carta ao editor) nem /papers e /abstract
+  /artigo (que escrevem o manuscrito), /paper cover (carta ao editor) nem /frontiers e /abstract
   (leem papers alheios).
 ---
 
